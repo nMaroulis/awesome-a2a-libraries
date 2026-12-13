@@ -240,6 +240,7 @@ Open A2A protocol + relay server for person-to-person matching through AI agents
 - Maturity: Production (live at yoap.io)
 - Notes: People-matching protocol. Includes SKILL.md for instant agent integration.
 - Tags: 🌐 Multi-agent, 👥 People-matching, 🔓 Open protocol
+- [holosol-adapters (`a2a-crewai`)](https://github.com/staccDOTsol/holosol-adapters) - MIT-licensed Python A2A Agent Card client (`HolosolA2AClient`) with CrewAI/AutoGen helpers for discovering and calling HTTP 402 (x402 v2) multi-chain RPC and verifiable EV endpoints (`https://holosol.xyz/.well-known/agent-card.json`).
 ### JavaScript / TypeScript
 
 - **[A2A JS SDK](https://github.com/a2aproject/a2a-js)**  
