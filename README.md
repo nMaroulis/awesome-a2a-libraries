@@ -226,6 +226,14 @@ Optional tags highlight notable characteristics:
   - **Notes**: Optimized for rapid experimentation, includes abstractions for each A2A component (discovery, messaging, session management) and LLM & tooling.
   - **Tags**: 🧪 Research / Prototype, 🧩 Extensible, 🌐 Multi-agent, ✅ Beginner-friendly
 
+- **[AgentGate Connect for Python](https://github.com/bdbrown4/agentgate/tree/main/sdks/python)**
+
+  Mount an A2A endpoint in an ASGI app and handle messages with an `on_message` callback.
+  - **Role**: SDK (A2A server)
+  - **Model**: Peer-to-peer
+  - **Transport / Integration**: JSON-RPC over HTTP, SSE
+  - **Maturity**: Usable
+
 ---
 
 ---
@@ -255,6 +263,14 @@ Open A2A protocol + relay server for person-to-person matching through AI agents
   - **Maturity:** Production-ready
   - **Notes:** Official JS/TS reference SDK.
   - **Tags:** 🌐 Multi-agent, 📜 Spec-faithful
+
+- **[AgentGate for TypeScript](https://github.com/bdbrown4/agentgate/tree/main/sdks/typescript)**
+
+  Publish skills on an Agent Card and handle A2A messages through a Fetch-compatible request handler.
+  - **Role**: SDK (A2A server)
+  - **Model**: Peer-to-peer
+  - **Transport / Integration**: JSON-RPC over HTTP, SSE
+  - **Maturity**: Usable
 
 ---
 
@@ -306,6 +322,14 @@ Open A2A protocol + relay server for person-to-person matching through AI agents
   - **Notes**: Includes session management and authentication helpers beyond the core spec.
   - **Tags**: 🧪 Research / Prototype, 🧩 Extensible
 
+- **[AgentGate Connect for Go](https://github.com/bdbrown4/agentgate/tree/main/sdks/go)**
+
+  Serve an Agent Card and an A2A endpoint from a `net/http` handler using `gateway.AgentOptions`.
+  - **Role**: SDK (A2A server)
+  - **Model**: Peer-to-peer
+  - **Transport / Integration**: JSON-RPC over HTTP, SSE
+  - **Maturity**: Usable
+
 ---
 
 ### Rust
@@ -324,6 +348,14 @@ Open A2A protocol + relay server for person-to-person matching through AI agents
   - **Notes**: Focuses on correctness and performance; suitable for systems-level integrations.
   - **Tags**: 🧪 Research / Prototype, ⚡ High-performance
 
+- **[AgentGate Connect for Rust](https://github.com/bdbrown4/agentgate/tree/main/sdks/rust)**
+
+  Use an Axum router to serve an Agent Card and route A2A messages to an async Rust handler.
+  - **Role**: SDK (A2A server)
+  - **Model**: Peer-to-peer
+  - **Transport / Integration**: JSON-RPC over HTTP, SSE
+  - **Maturity**: Usable
+
 ---
 
 ### C#
@@ -341,6 +373,14 @@ Open A2A protocol + relay server for person-to-person matching through AI agents
   - **Maturity**: Production-ready
   - **Notes**: Designed for .NET and ASP.NET Core applications with support for modern .NET features.
   - **Tags**: 🌐 Multi-agent, 📜 Spec-faithful
+
+- **[AgentGate Connect for .NET](https://github.com/bdbrown4/agentgate/tree/main/sdks/dotnet)**
+
+  Handle A2A requests in ASP.NET Core with an `OnMessage` callback and a configurable task store.
+  - **Role**: SDK (A2A server)
+  - **Model**: Peer-to-peer
+  - **Transport / Integration**: JSON-RPC over HTTP, SSE
+  - **Maturity**: Usable
 
 ---
 
